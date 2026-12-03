@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.2](https://github.com/Rubio-Enterprises/rubio-cli-kit/compare/v2.0.1...v2.0.2) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** update dependency typer to &gt;=0.29.3 ([#188](https://github.com/Rubio-Enterprises/rubio-cli-kit/issues/188)) ([eed4948](https://github.com/Rubio-Enterprises/rubio-cli-kit/commit/eed4948785a7c95b801de9a18e1d1410b21a46d8))
+
 ## [2.0.1](https://github.com/Rubio-Enterprises/rubio-cli-kit/compare/v2.0.0...v2.0.1) (2026-11-26)
 
 
