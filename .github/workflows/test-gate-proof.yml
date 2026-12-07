@@ -1,0 +1,15 @@
+# Throwaway proof for Rubio-Enterprises/.github ci/test-gate-waits-for-image. Never merge.
+name: test-gate-proof
+"on":
+  pull_request:
+    types: [edited]
+permissions: {}
+jobs:
+  proof:
+    permissions:
+      actions: read
+      contents: read
+      packages: read
+    uses: Rubio-Enterprises/.github/.github/workflows/test-gate.yml@ci/test-gate-waits-for-image
+    with:
+      qualification-central-ref: ci/test-gate-waits-for-image
