@@ -7,7 +7,7 @@
       "verifiedBy": "regression test",
       "concern": "test",
       "classname": "tests.test_import",
-      "name": "test_distribution_ships_all_four_helper_modules",
+      "name": "test_distribution_ships_no_such_module",
       "atBase": "pass",
       "origin": "existing"
     }
