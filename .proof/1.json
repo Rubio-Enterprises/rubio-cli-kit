@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "issue": 1,
+  "tests": [
+    {
+      "criterion": 1,
+      "verifiedBy": "regression test",
+      "concern": "test",
+      "classname": "tests.test_import",
+      "name": "test_distribution_ships_all_four_helper_modules",
+      "atBase": "pass",
+      "origin": "existing"
+    }
+  ]
+}

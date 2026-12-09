@@ -1,0 +1,15 @@
+# Temporary: runs the candidate Test Gate of standards#1124 on this pull request. Never merged.
+name: candidate Test Gate
+
+"on":
+  pull_request:
+
+permissions:
+  contents: read
+  packages: read
+
+jobs:
+  candidate:
+    uses: Rubio-Enterprises/.github/.github/workflows/test-gate.yml@feat/test-gate-command
+    with:
+      qualification-central-ref: feat/test-gate-command
